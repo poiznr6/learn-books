@@ -663,6 +663,56 @@
     "Keep control",
     "Make prompts better"
    ]
+  },
+  {
+   "id": "move",
+   "name": "Built to Move",
+   "by": "Kelly and Juliet Starrett",
+   "topic": "Recovery and injuries",
+   "v": 1,
+   "look": {
+    "g": {
+     "light": "#171B12",
+     "dark": "#10130C"
+    },
+    "k": {
+     "light": "#F4F7EC",
+     "dark": "#F4F7EC"
+    },
+    "a": {
+     "light": "#C9F24D",
+     "dark": "#C9F24D"
+    },
+    "v": {
+     "light": "#2B3222",
+     "dark": "#252B1C"
+    },
+    "m": {
+     "light": "#6C7F3C",
+     "dark": "#617236"
+    },
+    "r": 12,
+    "d": "default",
+    "tw": "black",
+    "p": 1,
+    "al": "center",
+    "nx": "Next"
+   },
+   "l": [
+    "Ten small tests",
+    "Off the floor",
+    "Breathe through your nose",
+    "Open the front of your hips",
+    "Walk",
+    "Neck and shoulders",
+    "Eat for your tissue",
+    "Squat",
+    "Stand on one leg",
+    "Sit less, move more",
+    "Sleep: here it happens",
+    "When something hurts",
+    "Your three weeks"
+   ]
   }
  ]
 }
