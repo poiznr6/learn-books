@@ -1,0 +1,96 @@
+{
+ "books": [
+  {
+   "id": "habits",
+   "name": "Atomic Habits",
+   "by": "James Clear",
+   "topic": "Habits",
+   "v": 1,
+   "look": {
+    "g": {
+     "light": "#EFF5F0",
+     "dark": "#0E1411"
+    },
+    "k": {
+     "light": "#15241B",
+     "dark": "#E9F2EC"
+    },
+    "a": {
+     "light": "#1C7345",
+     "dark": "#82DBA6"
+    },
+    "v": {
+     "light": "#D0E3D7",
+     "dark": "#25382D"
+    },
+    "m": {
+     "light": "#9FC6AF",
+     "dark": "#3F6B52"
+    },
+    "r": 20,
+    "d": "rounded",
+    "p": 0
+   },
+   "l": [
+    "One percent better",
+    "The long flat stretch",
+    "Systems before goals",
+    "Every action is a vote",
+    "How a habit runs",
+    "Design the room",
+    "Make it attractive",
+    "Make it easy",
+    "Make it satisfying",
+    "Hard enough to stay"
+   ]
+  },
+  {
+   "id": "money",
+   "name": "The Psychology of Money",
+   "by": "Morgan Housel",
+   "topic": "Money",
+   "v": 1,
+   "look": {
+    "g": {
+     "light": "#F4F5F9",
+     "dark": "#0E1017"
+    },
+    "k": {
+     "light": "#151A2C",
+     "dark": "#ECEEF6"
+    },
+    "a": {
+     "light": "#3447BD",
+     "dark": "#A3B0FF"
+    },
+    "v": {
+     "light": "#DADEEE",
+     "dark": "#262B40"
+    },
+    "m": {
+     "light": "#A9B1DE",
+     "dark": "#4A5487"
+    },
+    "r": 6,
+    "d": "default",
+    "fw": "condensed",
+    "tw": "semibold",
+    "line": 1,
+    "p": 1,
+    "ca": 1
+   },
+   "l": [
+    "Nobody is crazy",
+    "Luck and risk",
+    "The moving goalpost",
+    "Time does the work",
+    "Getting rich, staying rich",
+    "A few winners pay for all",
+    "Buy your time back",
+    "The wealth you don't see",
+    "Room for error",
+    "The price of a good return"
+   ]
+  }
+ ]
+}
