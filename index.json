@@ -612,6 +612,57 @@
     "Don't think of the white bear",
     "Know thyself"
    ]
+  },
+  {
+   "id": "prompt",
+   "name": "Claude Prompting Guide",
+   "short": "Prompting",
+   "by": "Anthropic docs",
+   "topic": "AI and vibe coding",
+   "v": 1,
+   "look": {
+    "g": {
+     "light": "#0D1014",
+     "dark": "#0D1014"
+    },
+    "k": {
+     "light": "#E9EDF0",
+     "dark": "#E9EDF0"
+    },
+    "a": {
+     "light": "#7FF0A8",
+     "dark": "#7FF0A8"
+    },
+    "v": {
+     "light": "#1D242B",
+     "dark": "#1D242B"
+    },
+    "m": {
+     "light": "#47625A",
+     "dark": "#47625A"
+    },
+    "r": 6,
+    "d": "default",
+    "td": "monospaced",
+    "tw": "semibold",
+    "p": 0,
+    "nx": "Next"
+   },
+   "l": [
+    "Say what you want",
+    "Say why",
+    "Show an example",
+    "Tags and order",
+    "Long documents",
+    "The shape of the answer",
+    "Let it think",
+    "When it makes things up",
+    "Vibe coding: begin",
+    "Give it something to check with",
+    "Keep it in mind",
+    "Keep control",
+    "Make prompts better"
+   ]
   }
  ]
 }
