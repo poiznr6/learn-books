@@ -5,7 +5,7 @@
    "name": "Atomic Habits",
    "by": "James Clear",
    "topic": "Habits",
-   "v": 1,
+   "v": 2,
    "look": {
     "g": {
      "light": "#EFF5F0",
@@ -41,7 +41,9 @@
     "Make it attractive",
     "Make it easy",
     "Make it satisfying",
-    "Hard enough to stay"
+    "Hard enough to stay",
+    "Break a bad habit",
+    "Pick your field"
    ]
   },
   {
@@ -50,7 +52,7 @@
    "short": "Money",
    "by": "Morgan Housel",
    "topic": "Money",
-   "v": 1,
+   "v": 2,
    "look": {
     "g": {
      "light": "#F4F5F9",
@@ -90,7 +92,13 @@
     "Buy your time back",
     "The wealth you don't see",
     "Room for error",
-    "The price of a good return"
+    "The price of a good return",
+    "Good enough to stick with",
+    "What history can't show you",
+    "You will change",
+    "Why bad news sounds smart",
+    "The stories you want to believe",
+    "Your own rules"
    ]
   },
   {
