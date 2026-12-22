@@ -462,6 +462,57 @@
     "Five times why",
     "Your own start-up, this week"
    ]
+  },
+  {
+   "id": "four",
+   "name": "The 4-Hour Workweek",
+   "short": "4-Hour Workweek",
+   "by": "Tim Ferriss",
+   "topic": "Travel income",
+   "v": 1,
+   "look": {
+    "g": {
+     "light": "#E2F6FA",
+     "dark": "#07181C"
+    },
+    "k": {
+     "light": "#07282F",
+     "dark": "#E4F6F9"
+    },
+    "a": {
+     "light": "#00768C",
+     "dark": "#63D6EB"
+    },
+    "v": {
+     "light": "#BFE7EF",
+     "dark": "#143138"
+    },
+    "m": {
+     "light": "#86CBD8",
+     "dark": "#2F6B78"
+    },
+    "r": 14,
+    "d": "rounded",
+    "tw": "bold",
+    "p": 1,
+    "al": "center",
+    "nx": "Next"
+   },
+   "l": [
+    "Rich in time",
+    "Write down your fear",
+    "Dream with a price tag",
+    "Do less",
+    "Less time, better work",
+    "The art of not knowing",
+    "Fewer interruptions",
+    "Let somebody else do it",
+    "Find something that sells itself",
+    "Test it with a small ad",
+    "Get out of the office",
+    "Mini-retirements",
+    "And then?"
+   ]
   }
  ]
 }
