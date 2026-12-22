@@ -513,6 +513,57 @@
     "Mini-retirements",
     "And then?"
    ]
+  },
+  {
+   "id": "friends",
+   "name": "How to Win Friends and Influence People",
+   "short": "Win Friends",
+   "by": "Dale Carnegie",
+   "topic": "Communication",
+   "v": 1,
+   "look": {
+    "g": {
+     "light": "#FBF6F7",
+     "dark": "#170C10"
+    },
+    "k": {
+     "light": "#2B0F17",
+     "dark": "#F8ECEF"
+    },
+    "a": {
+     "light": "#7C1D35",
+     "dark": "#F0A2B4"
+    },
+    "v": {
+     "light": "#F0DCE1",
+     "dark": "#38202A"
+    },
+    "m": {
+     "light": "#D3A3AF",
+     "dark": "#74414F"
+    },
+    "r": 4,
+    "d": "serif",
+    "tw": "semibold",
+    "p": 0,
+    "nx": "Next"
+   },
+   "l": [
+    "Stop finding fault",
+    "Honest appreciation",
+    "Start with what they want",
+    "Be interested, and smile",
+    "Names, and listening",
+    "Let them feel important",
+    "You can't win an argument",
+    "Say it without “you're wrong”",
+    "Friendly, and with a yes",
+    "Let them talk, let them find it",
+    "Through their eyes",
+    "Move them",
+    "Correct without hurting",
+    "Let them shine"
+   ]
   }
  ]
 }
