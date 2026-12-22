@@ -412,6 +412,56 @@
     "Take it into the day",
     "What changes"
    ]
+  },
+  {
+   "id": "lean",
+   "name": "The Lean Startup",
+   "short": "Lean Startup",
+   "by": "Eric Ries",
+   "topic": "Online business",
+   "v": 1,
+   "look": {
+    "g": {
+     "light": "#123B7A",
+     "dark": "#0B2450"
+    },
+    "k": {
+     "light": "#F2F7FF",
+     "dark": "#F2F7FF"
+    },
+    "a": {
+     "light": "#FFD35C",
+     "dark": "#FFD35C"
+    },
+    "v": {
+     "light": "#24508F",
+     "dark": "#1B3D72"
+    },
+    "m": {
+     "light": "#6F97CF",
+     "dark": "#54799F"
+    },
+    "r": 0,
+    "d": "default",
+    "tw": "semibold",
+    "line": 1,
+    "p": 0,
+    "ca": 1,
+    "nx": "Next"
+   },
+   "l": [
+    "An idea is only a guess",
+    "Learning is the product",
+    "Test it like a scientist",
+    "The smallest thing that works",
+    "Numbers that lie",
+    "Three steps to a baseline",
+    "Turn or go on",
+    "Small batches",
+    "How it grows",
+    "Five times why",
+    "Your own start-up, this week"
+   ]
   }
  ]
 }
