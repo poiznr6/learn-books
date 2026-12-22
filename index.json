@@ -207,6 +207,107 @@
     "Same thing, other words",
     "Two selves"
    ]
+  },
+  {
+   "id": "nvc",
+   "name": "Nonviolent Communication",
+   "short": "Nonviolent Comm.",
+   "by": "Marshall Rosenberg",
+   "topic": "Relationships",
+   "v": 1,
+   "look": {
+    "g": {
+     "light": "#FFF7E6",
+     "dark": "#19130A"
+    },
+    "k": {
+     "light": "#2B1D08",
+     "dark": "#F7EEDC"
+    },
+    "a": {
+     "light": "#8A4B00",
+     "dark": "#FFC06A"
+    },
+    "v": {
+     "light": "#F8E2B8",
+     "dark": "#3C2C13"
+    },
+    "m": {
+     "light": "#EBC680",
+     "dark": "#6B4D20"
+    },
+    "r": 18,
+    "d": "rounded",
+    "tw": "semibold",
+    "box": 1,
+    "p": 2,
+    "nx": "Next"
+   },
+   "l": [
+    "Four parts of a sentence",
+    "Words that close a door",
+    "What a camera sees",
+    "A real feeling",
+    "Where feelings come from",
+    "Ask for something doable",
+    "Just be there",
+    "When it gets rough",
+    "Be kind to yourself",
+    "Anger, all of it",
+    "Settle a fight",
+    "A thank-you that lands"
+   ]
+  },
+  {
+   "id": "feel",
+   "name": "Feeling Good",
+   "by": "David D. Burns",
+   "topic": "Mental health",
+   "v": 1,
+   "look": {
+    "g": {
+     "light": "#D6E9FB",
+     "dark": "#0D1B2A"
+    },
+    "k": {
+     "light": "#0C2340",
+     "dark": "#EAF3FC"
+    },
+    "a": {
+     "light": "#173F7A",
+     "dark": "#9CC7FF"
+    },
+    "v": {
+     "light": "#FFFFFF",
+     "dark": "#1D3249"
+    },
+    "m": {
+     "light": "#A9CDEF",
+     "dark": "#3A5F88"
+    },
+    "r": 8,
+    "d": "default",
+    "tw": "bold",
+    "p": 0,
+    "ca": 1,
+    "nx": "Next"
+   },
+   "l": [
+    "Your thoughts make your mood",
+    "Ten twists, part one",
+    "Ten twists, part two",
+    "Three columns",
+    "You don't have to earn your worth",
+    "Doing nothing",
+    "Test your predictions",
+    "When somebody criticizes you",
+    "Anger is yours",
+    "Guilt that helps nobody",
+    "Sad isn't depressed",
+    "The rules underneath",
+    "Dare to be average",
+    "When you need more than a book"
+   ]
   }
  ]
 }
