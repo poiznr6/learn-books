@@ -91,6 +91,57 @@
     "Room for error",
     "The price of a good return"
    ]
+  },
+  {
+   "id": "nego",
+   "name": "Never Split the Difference",
+   "by": "Chris Voss",
+   "topic": "Sales",
+   "v": 1,
+   "look": {
+    "g": {
+     "light": "#17181D",
+     "dark": "#17181D"
+    },
+    "k": {
+     "light": "#F5F1EC",
+     "dark": "#F5F1EC"
+    },
+    "a": {
+     "light": "#FFA084",
+     "dark": "#FFA084"
+    },
+    "v": {
+     "light": "#33353F",
+     "dark": "#33353F"
+    },
+    "m": {
+     "light": "#85604F",
+     "dark": "#85604F"
+    },
+    "r": 14,
+    "d": "default",
+    "p": 2,
+    "box": 1,
+    "nx": "Go on"
+   },
+   "l": [
+    "The question that broke Harvard",
+    "Three voices",
+    "Repeat three words",
+    "Name the feeling",
+    "Say the worst first",
+    "Start with no",
+    "“That's right”",
+    "Time and the word “fair”",
+    "Bend the scale",
+    "Questions that hand over the wheel",
+    "From yes to done",
+    "Three people, three clocks",
+    "The last number",
+    "Black swans",
+    "One page before you go in"
+   ]
   }
  ]
 }
