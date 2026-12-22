@@ -308,6 +308,59 @@
     "Dare to be average",
     "When you need more than a book"
    ]
+  },
+  {
+   "id": "seven",
+   "name": "The 7 Habits of Highly Effective People",
+   "short": "The 7 Habits",
+   "by": "Stephen R. Covey",
+   "topic": "Self-improvement",
+   "v": 1,
+   "look": {
+    "g": {
+     "light": "#FFFFFF",
+     "dark": "#000000"
+    },
+    "k": {
+     "light": "#0A0A0A",
+     "dark": "#F5F5F5"
+    },
+    "a": {
+     "light": "#111111",
+     "dark": "#FFFFFF"
+    },
+    "v": {
+     "light": "#E7E7E7",
+     "dark": "#2A2A2A"
+    },
+    "m": {
+     "light": "#BDBDBD",
+     "dark": "#5A5A5A"
+    },
+    "r": 0,
+    "d": "default",
+    "tw": "heavy",
+    "p": 1,
+    "ca": 1,
+    "nx": "Continue"
+   },
+   "l": [
+    "The way you see it",
+    "Three stages of growing up",
+    "The goose and the egg",
+    "Habit 1: You choose",
+    "What you can change",
+    "Habit 2: Start with the end",
+    "A page about yourself",
+    "Habit 3: First things first",
+    "Plan a week, not a day",
+    "Let others do it",
+    "Trust is an account",
+    "Habit 4: Both win",
+    "Habit 5: Understand first",
+    "Habit 6: Something better than either",
+    "Habit 7: Sharpen the saw"
+   ]
   }
  ]
 }
