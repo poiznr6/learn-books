@@ -361,6 +361,57 @@
     "Habit 6: Something better than either",
     "Habit 7: Sharpen the saw"
    ]
+  },
+  {
+   "id": "mindful",
+   "name": "Mindfulness in Plain English",
+   "short": "Mindfulness",
+   "by": "Bhante Gunaratana",
+   "topic": "Meditation",
+   "v": 1,
+   "look": {
+    "g": {
+     "light": "#0F2A33",
+     "dark": "#0A1F26"
+    },
+    "k": {
+     "light": "#EDF5F4",
+     "dark": "#EDF5F4"
+    },
+    "a": {
+     "light": "#F0CF8A",
+     "dark": "#F0CF8A"
+    },
+    "v": {
+     "light": "#1F434E",
+     "dark": "#1A3944"
+    },
+    "m": {
+     "light": "#4E7C88",
+     "dark": "#42707C"
+    },
+    "r": 24,
+    "d": "rounded",
+    "tw": "regular",
+    "al": "center",
+    "p": 2,
+    "nx": "Go on"
+   },
+   "l": [
+    "Why sit still?",
+    "What it isn't",
+    "Seeing clearly",
+    "The right attitude",
+    "The breath",
+    "The body: like a mountain",
+    "When, where, how long",
+    "A kind start",
+    "When it's hard",
+    "When the mind runs off",
+    "Mindfulness, exactly",
+    "Take it into the day",
+    "What changes"
+   ]
   }
  ]
 }
