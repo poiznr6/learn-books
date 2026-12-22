@@ -47,6 +47,7 @@
   {
    "id": "money",
    "name": "The Psychology of Money",
+   "short": "Money",
    "by": "Morgan Housel",
    "topic": "Money",
    "v": 1,
@@ -95,6 +96,7 @@
   {
    "id": "nego",
    "name": "Never Split the Difference",
+   "short": "Never Split",
    "by": "Chris Voss",
    "topic": "Sales",
    "v": 1,
@@ -141,6 +143,61 @@
     "The last number",
     "Black swans",
     "One page before you go in"
+   ]
+  },
+  {
+   "id": "think",
+   "name": "Thinking, Fast and Slow",
+   "short": "Fast and Slow",
+   "by": "Daniel Kahneman",
+   "topic": "Mindset",
+   "v": 1,
+   "look": {
+    "g": {
+     "light": "#FAFAFC",
+     "dark": "#0C0B12"
+    },
+    "k": {
+     "light": "#1A1528",
+     "dark": "#F0EDF8"
+    },
+    "a": {
+     "light": "#5B3DC8",
+     "dark": "#B9A6FF"
+    },
+    "v": {
+     "light": "#E1DBF3",
+     "dark": "#2B2541"
+    },
+    "m": {
+     "light": "#B7A7E3",
+     "dark": "#554787"
+    },
+    "r": 12,
+    "d": "default",
+    "tw": "bold",
+    "al": "center",
+    "p": 1,
+    "nx": "Continue"
+   },
+   "l": [
+    "Two ways to think",
+    "The lazy checker",
+    "Easy feels true",
+    "What you see is all there is",
+    "An easier question",
+    "The trouble with small numbers",
+    "Anchors",
+    "What comes to mind",
+    "Forgetting the base",
+    "Back to the average",
+    "The story afterwards",
+    "Formula or gut",
+    "Why everything takes longer",
+    "Losing hurts more",
+    "Almost sure isn't sure",
+    "Same thing, other words",
+    "Two selves"
    ]
   }
  ]
