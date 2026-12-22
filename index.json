@@ -564,6 +564,54 @@
     "Correct without hurting",
     "Let them shine"
    ]
+  },
+  {
+   "id": "will",
+   "name": "The Willpower Instinct",
+   "short": "Willpower",
+   "by": "Kelly McGonigal",
+   "topic": "Discipline",
+   "v": 1,
+   "look": {
+    "g": {
+     "light": "#FFE9D6",
+     "dark": "#1C1109"
+    },
+    "k": {
+     "light": "#33180A",
+     "dark": "#FBEDE2"
+    },
+    "a": {
+     "light": "#B3430A",
+     "dark": "#FFAE78"
+    },
+    "v": {
+     "light": "#FFCFA8",
+     "dark": "#40260F"
+    },
+    "m": {
+     "light": "#F3A469",
+     "dark": "#80481F"
+    },
+    "r": 10,
+    "d": "default",
+    "tw": "heavy",
+    "al": "center",
+    "p": 2,
+    "nx": "Next"
+   },
+   "l": [
+    "Three powers, not one",
+    "Pause, and plan",
+    "It gets tired, and it can be trained",
+    "Good people, bad deeds",
+    "The big lie of wanting",
+    "What the hell",
+    "The future for sale",
+    "Contagious",
+    "Don't think of the white bear",
+    "Know thyself"
+   ]
   }
  ]
 }
