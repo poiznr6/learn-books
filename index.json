@@ -713,6 +713,54 @@
     "When something hurts",
     "Your three weeks"
    ]
+  },
+  {
+   "id": "roam",
+   "name": "Vagabonding",
+   "by": "Rolf Potts",
+   "topic": "Solo travel",
+   "v": 1,
+   "look": {
+    "g": {
+     "light": "#D9ECE4",
+     "dark": "#0C1B17"
+    },
+    "k": {
+     "light": "#0F2A23",
+     "dark": "#E6F3EE"
+    },
+    "a": {
+     "light": "#C0382B",
+     "dark": "#FF9384"
+    },
+    "v": {
+     "light": "#B9DACD",
+     "dark": "#1D352E"
+    },
+    "m": {
+     "light": "#8FBFAC",
+     "dark": "#3D6A5B"
+    },
+    "r": 16,
+    "d": "serif",
+    "tw": "semibold",
+    "p": 2,
+    "ca": 1,
+    "nx": "Onward"
+   },
+   "l": [
+    "What vagabonding is",
+    "Earn your freedom",
+    "Simplify",
+    "Learn, and keep learning",
+    "The first days",
+    "Slow down",
+    "People",
+    "On your own",
+    "When things go wrong",
+    "Let it change you",
+    "Coming home"
+   ]
   }
  ]
 }
