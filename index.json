@@ -58,7 +58,7 @@
    "short": "Money",
    "by": "Morgan Housel",
    "topic": "Money",
-   "v": 4,
+   "v": 5,
    "look": {
     "g": {
      "light": "#F4F5F9",
@@ -174,7 +174,7 @@
    "short": "Fast and Slow",
    "by": "Daniel Kahneman",
    "topic": "Mindset",
-   "v": 4,
+   "v": 5,
    "look": {
     "g": {
      "light": "#FAFAFC",
@@ -564,7 +564,7 @@
    "short": "Win Friends",
    "by": "Dale Carnegie",
    "topic": "Communication",
-   "v": 3,
+   "v": 4,
    "look": {
     "g": {
      "light": "#FBF6F7",
@@ -724,7 +724,7 @@
    "name": "Built to Move",
    "by": "Kelly and Juliet Starrett",
    "topic": "Recovery and injuries",
-   "v": 3,
+   "v": 4,
    "look": {
     "g": {
      "light": "#171B12",
@@ -776,7 +776,7 @@
    "name": "Vagabonding",
    "by": "Rolf Potts",
    "topic": "Solo travel",
-   "v": 3,
+   "v": 4,
    "look": {
     "g": {
      "light": "#D9ECE4",
