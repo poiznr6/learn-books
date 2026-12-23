@@ -670,7 +670,7 @@
    "short": "Prompting",
    "by": "Anthropic docs",
    "topic": "AI and vibe coding",
-   "v": 2,
+   "v": 3,
    "look": {
     "g": {
      "light": "#0D1014",
@@ -711,7 +711,12 @@
     "Give it something to check with",
     "Keep it in mind",
     "Keep control",
-    "Make prompts better"
+    "Make prompts better",
+    "Give it hands",
+    "Files, pictures, tables",
+    "Writing with it",
+    "An app in one weekend",
+    "The limits you should know"
    ]
   },
   {
