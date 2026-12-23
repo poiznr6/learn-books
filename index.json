@@ -5,7 +5,7 @@
    "name": "Atomic Habits",
    "by": "James Clear",
    "topic": "Habits",
-   "v": 2,
+   "v": 3,
    "look": {
     "g": {
      "light": "#EFF5F0",
@@ -52,7 +52,7 @@
    "short": "Money",
    "by": "Morgan Housel",
    "topic": "Money",
-   "v": 2,
+   "v": 3,
    "look": {
     "g": {
      "light": "#F4F5F9",
@@ -107,7 +107,7 @@
    "short": "Never Split",
    "by": "Chris Voss",
    "topic": "Sales",
-   "v": 1,
+   "v": 2,
    "look": {
     "g": {
      "light": "#17181D",
@@ -132,8 +132,7 @@
     "r": 14,
     "d": "default",
     "p": 2,
-    "box": 1,
-    "nx": "Go on"
+    "box": 1
    },
    "l": [
     "The question that broke Harvard",
@@ -159,7 +158,7 @@
    "short": "Fast and Slow",
    "by": "Daniel Kahneman",
    "topic": "Mindset",
-   "v": 1,
+   "v": 3,
    "look": {
     "g": {
      "light": "#FAFAFC",
@@ -184,9 +183,7 @@
     "r": 12,
     "d": "default",
     "tw": "bold",
-    "al": "center",
-    "p": 1,
-    "nx": "Continue"
+    "p": 1
    },
    "l": [
     "Two ways to think",
@@ -214,7 +211,7 @@
    "short": "Nonviolent Comm.",
    "by": "Marshall Rosenberg",
    "topic": "Relationships",
-   "v": 1,
+   "v": 2,
    "look": {
     "g": {
      "light": "#FFF7E6",
@@ -240,8 +237,7 @@
     "d": "rounded",
     "tw": "semibold",
     "box": 1,
-    "p": 2,
-    "nx": "Next"
+    "p": 2
    },
    "l": [
     "Four parts of a sentence",
@@ -263,7 +259,7 @@
    "name": "Feeling Good",
    "by": "David D. Burns",
    "topic": "Mental health",
-   "v": 1,
+   "v": 2,
    "look": {
     "g": {
      "light": "#D6E9FB",
@@ -289,8 +285,7 @@
     "d": "default",
     "tw": "bold",
     "p": 0,
-    "ca": 1,
-    "nx": "Next"
+    "ca": 1
    },
    "l": [
     "Your thoughts make your mood",
@@ -315,7 +310,7 @@
    "short": "The 7 Habits",
    "by": "Stephen R. Covey",
    "topic": "Self-improvement",
-   "v": 1,
+   "v": 2,
    "look": {
     "g": {
      "light": "#FFFFFF",
@@ -341,8 +336,7 @@
     "d": "default",
     "tw": "heavy",
     "p": 1,
-    "ca": 1,
-    "nx": "Continue"
+    "ca": 1
    },
    "l": [
     "The way you see it",
@@ -368,7 +362,7 @@
    "short": "Mindfulness",
    "by": "Bhante Gunaratana",
    "topic": "Meditation",
-   "v": 1,
+   "v": 2,
    "look": {
     "g": {
      "light": "#0F2A33",
@@ -393,9 +387,7 @@
     "r": 24,
     "d": "rounded",
     "tw": "regular",
-    "al": "center",
-    "p": 2,
-    "nx": "Go on"
+    "p": 2
    },
    "l": [
     "Why sit still?",
@@ -419,7 +411,7 @@
    "short": "Lean Startup",
    "by": "Eric Ries",
    "topic": "Online business",
-   "v": 1,
+   "v": 2,
    "look": {
     "g": {
      "light": "#123B7A",
@@ -446,8 +438,7 @@
     "tw": "semibold",
     "line": 1,
     "p": 0,
-    "ca": 1,
-    "nx": "Next"
+    "ca": 1
    },
    "l": [
     "An idea is only a guess",
@@ -469,7 +460,7 @@
    "short": "4-Hour Workweek",
    "by": "Tim Ferriss",
    "topic": "Travel income",
-   "v": 1,
+   "v": 2,
    "look": {
     "g": {
      "light": "#E2F6FA",
@@ -494,9 +485,7 @@
     "r": 14,
     "d": "rounded",
     "tw": "bold",
-    "p": 1,
-    "al": "center",
-    "nx": "Next"
+    "p": 1
    },
    "l": [
     "Rich in time",
@@ -520,7 +509,7 @@
    "short": "Win Friends",
    "by": "Dale Carnegie",
    "topic": "Communication",
-   "v": 1,
+   "v": 2,
    "look": {
     "g": {
      "light": "#FBF6F7",
@@ -545,8 +534,7 @@
     "r": 4,
     "d": "serif",
     "tw": "semibold",
-    "p": 0,
-    "nx": "Next"
+    "p": 0
    },
    "l": [
     "Stop finding fault",
@@ -571,7 +559,7 @@
    "short": "Willpower",
    "by": "Kelly McGonigal",
    "topic": "Discipline",
-   "v": 1,
+   "v": 2,
    "look": {
     "g": {
      "light": "#FFE9D6",
@@ -596,9 +584,7 @@
     "r": 10,
     "d": "default",
     "tw": "heavy",
-    "al": "center",
-    "p": 2,
-    "nx": "Next"
+    "p": 2
    },
    "l": [
     "Three powers, not one",
@@ -619,7 +605,7 @@
    "short": "Prompting",
    "by": "Anthropic docs",
    "topic": "AI and vibe coding",
-   "v": 1,
+   "v": 2,
    "look": {
     "g": {
      "light": "#0D1014",
@@ -645,8 +631,7 @@
     "d": "default",
     "td": "monospaced",
     "tw": "semibold",
-    "p": 0,
-    "nx": "Next"
+    "p": 0
    },
    "l": [
     "Say what you want",
@@ -669,7 +654,7 @@
    "name": "Built to Move",
    "by": "Kelly and Juliet Starrett",
    "topic": "Recovery and injuries",
-   "v": 1,
+   "v": 2,
    "look": {
     "g": {
      "light": "#171B12",
@@ -694,9 +679,7 @@
     "r": 12,
     "d": "default",
     "tw": "black",
-    "p": 1,
-    "al": "center",
-    "nx": "Next"
+    "p": 1
    },
    "l": [
     "Ten small tests",
@@ -719,7 +702,7 @@
    "name": "Vagabonding",
    "by": "Rolf Potts",
    "topic": "Solo travel",
-   "v": 1,
+   "v": 2,
    "look": {
     "g": {
      "light": "#D9ECE4",
@@ -745,8 +728,7 @@
     "d": "serif",
     "tw": "semibold",
     "p": 2,
-    "ca": 1,
-    "nx": "Onward"
+    "ca": 1
    },
    "l": [
     "What vagabonding is",
@@ -760,6 +742,51 @@
     "When things go wrong",
     "Let it change you",
     "Coming home"
+   ]
+  },
+  {
+   "id": "dopa",
+   "name": "Dopamine Nation",
+   "by": "Anna Lembke",
+   "topic": "Quitting bad habits",
+   "v": 2,
+   "look": {
+    "g": {
+     "light": "#231038",
+     "dark": "#1A0B2B"
+    },
+    "k": {
+     "light": "#F7EFFC",
+     "dark": "#F7EFFC"
+    },
+    "a": {
+     "light": "#FF7DBE",
+     "dark": "#FF7DBE"
+    },
+    "v": {
+     "light": "#402457",
+     "dark": "#36204A"
+    },
+    "m": {
+     "light": "#8E5AA6",
+     "dark": "#7E4F94"
+    },
+    "r": 22,
+    "d": "rounded",
+    "tw": "heavy",
+    "p": 0
+   },
+   "l": [
+    "The seesaw in your brain",
+    "When it takes more and more",
+    "D and O: look",
+    "P and A: problems, and a break",
+    "M, I, N, E: see, next, try",
+    "Tie yourself down",
+    "Lean toward the hard side",
+    "Tell the truth",
+    "Instead of running away",
+    "Keep the balance"
    ]
   }
  ]
