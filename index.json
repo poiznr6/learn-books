@@ -776,7 +776,7 @@
    "name": "Vagabonding",
    "by": "Rolf Potts",
    "topic": "Solo travel",
-   "v": 2,
+   "v": 3,
    "look": {
     "g": {
      "light": "#D9ECE4",
@@ -815,7 +815,11 @@
     "On your own",
     "When things go wrong",
     "Let it change you",
-    "Coming home"
+    "Coming home",
+    "Those who went before you",
+    "Six months, in numbers",
+    "Leave little behind",
+    "A whole trip: Nia"
    ]
   },
   {
